@@ -12,7 +12,7 @@
 
 # Preparations
 
-````
+````cmd
 git clone https://github.com/takuya-takeuchi/NcnnDotNet
 cd NcnnDotNet
 git submodule update --init --recursive
@@ -20,14 +20,14 @@ git submodule update --init --recursive
 
 # How to build NcnnDotNet.Native
 
-````
+````cmd
 cd NcnnDotNet\nuget
 pwsh BuildWindows.ps1
 ````
 
 # How to build NcnnDotNet
 
-````
+````cmd
 cd NcnnDotNet\src\NcnnDotNet
 dotnet build -c Release
 ````
