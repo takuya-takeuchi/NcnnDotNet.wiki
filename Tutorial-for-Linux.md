@@ -8,9 +8,9 @@
 # Preparations
 
 ````bash
-git clone https://github.com/takuya-takeuchi/NcnnDotNet
-cd NcnnDotNet
-git submodule update --init --recursive
+$ git clone https://github.com/takuya-takeuchi/NcnnDotNet
+$ cd NcnnDotNet
+$ git submodule update --init --recursive
 ````
 
 # How to build NcnnDotNet.Native
@@ -18,27 +18,27 @@ git submodule update --init --recursive
 ## build docker image to development
 
 ````bash
-cd NcnnDotNet/docker
-pwsh build_devel.ps1
+$ cd NcnnDotNet/docker
+$ pwsh build_devel.ps1
 ````
 
 ## for Ubuntu Package
 
 ````bash
-cd NcnnDotNet/nuget
-pwsh BuildUbuntu16.ps1
+$ cd NcnnDotNet/nuget
+$ pwsh BuildUbuntu16.ps1
 ````
 
 ## for CentOS Package
 
 ````bash
-cd NcnnDotNet/nuget
-pwsh BuildCentOS7.ps1
+$ cd NcnnDotNet/nuget
+$ pwsh BuildCentOS7.ps1
 ````
 
 # How to build NcnnDotNet
 
 ````bash
-cd NcnnDotNet/src/NcnnDotNet
-dotnet build -c Release
+$ cd NcnnDotNet/src/NcnnDotNet
+$ dotnet build -c Release
 ````
