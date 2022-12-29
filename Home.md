@@ -7,5 +7,4 @@ Welcome to the NcnnDotNet wiki!
 * [[Tutorial for MacOS]]
 
 ### Development
-* [[How to build]]
 * [[Use Custom Layer]]
