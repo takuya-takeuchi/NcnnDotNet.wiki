@@ -1,7 +1,5 @@
 # Requirements
 
-* docker
-  * 19.0 or higher
 * [CMake](https://cmake.org/)
   * 3.12.1 or higher
   * If you do not want to add CMake path to environment variable, you must type fullpath of CMake when build library.
