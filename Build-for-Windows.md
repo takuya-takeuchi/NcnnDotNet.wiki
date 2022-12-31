@@ -5,6 +5,7 @@
   * If you do not want to add CMake path to environment variable, you must type fullpath of CMake when build library.
 * Visual Studio
   * Recommended 2017
+    * If you can not install it, you have to modify build scripts.
 * [.NET Core 3.1](https://www.microsoft.com/net/core)
 * [PowerShell Core 6](https://github.com/PowerShell/PowerShell/releases)
 * Vulakn SDK
